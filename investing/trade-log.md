@@ -10,6 +10,7 @@ Account: Agentic (••••6089). Maintained by the robinhood-trade-log skill
 | 2026-09-28 | $200.00 | First biweekly DCA deposit (next due ~2026-10-12) |
 | 2026-10-16 | $200.00 | DCA cycle 2 (next due ~2026-10-30) |
 | 2026-10-30 | $200.00 | DCA cycle 3 (next due ~2026-11-13) |
+| 2026-11-05 | $200.00 | Extra (off-schedule) deposit, invested same day with user's confirmation; does not replace the 2026-11-13 deposit |
 | by 2026-10-16 | $0.89 | Extra cash of unconfirmed source (likely a small dividend); invested in cycle 2 |
 
 ## Orders
@@ -36,10 +37,15 @@ Both orders were placed 2026-09-23 after hours and filled at the
 | 2026-10-30 | ETH | Buy | $8.10 | 0.003599 ETH | $2,250.45 | Filled | DCA cycle 3 | 6ae492e4 |
 | 2026-10-30 | VTI | Buy | $126.10 | 0.336940 | $374.25 | Filled | DCA cycle 3 | 6ae492e0 |
 | 2026-10-30 | VXUS | Buy | $39.95 | 0.483305 | $82.66 | Filled | DCA cycle 3 | 6ae492e1 |
+| 2026-11-05 | VTI | Buy | $133.35 | 0.359165 | $371.28 | Filled | Extra deposit | 6aec97fa |
+| 2026-11-05 | VXUS | Buy | $39.85 | 0.483280 | $82.46 | Filled | Extra deposit | 6aec97fc |
+| 2026-11-05 | BTC | Buy | $12.70 | 0.000160 BTC | $79,248.60 | Filled | Extra deposit | 6aec97fd |
+| 2026-11-05 | ETH | Buy | $4.15 | 0.001748 ETH | $2,372.95 | Filled | Extra deposit | 6aec97ff |
 
 Cycle 1 filled 2026-09-28 at about 10:08 AM ET. Cycle 2: crypto filled 2026-10-16 at about
 8:16 AM ET; VTI and VXUS queued pre-market and filled at the 9:30 AM ET open. Cycle 3: same pattern
-on 2026-10-30 (crypto at about 8:51 AM ET, funds at the open). Fees: $0.00. Crypto
+on 2026-10-30 (crypto at about 8:51 AM ET, funds at the open). Extra deposit:
+all four filled 2026-11-05 at about 9:51 AM ET during market hours. Fees: $0.00. Crypto
 prices include Robinhood's spread (about 1% above the market midpoint).
 
 ## Dividends
@@ -61,7 +67,7 @@ Pending installments from lump-sum deposits (dollar-cost averaging).
 
 ## Totals
 
-- Total deposited: $1,100.00 (plus $0.89 other cash)
-- Total invested: $1,046.72 (VTI $707.10, VXUS $221.95, BTC $80.71, ETH $36.96)
-- Cash buffer: $54.17
+- Total deposited: $1,300.00 (plus $0.89 other cash)
+- Total invested: $1,236.77 (VTI $840.45, VXUS $261.80, BTC $93.41, ETH $41.11)
+- Cash buffer: $64.12
 - Total dividends: $0.00
