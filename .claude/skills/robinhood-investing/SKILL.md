@@ -20,11 +20,13 @@ over the long term, always in the user's best interest.
 
 ## Strategy
 
-Default target allocation for invested money:
+Target allocation for invested money (dividend focus adopted
+2027-01-02 in a strategy review the user approved):
 
 | Holding | Target | Why |
 |---|---|---|
-| VTI (Vanguard Total Stock Market ETF) | 65% | Broad US stocks, ~0.03% fee |
+| SCHD (Schwab US Dividend Equity ETF) | 45% | 100 quality US dividend payers, ~3% yield, ~0.06% fee |
+| VTI (Vanguard Total Stock Market ETF) | 20% | Rest of the US market (growth, small caps), ~0.03% fee |
 | VXUS (Vanguard Total International Stock ETF) | 20% | Non-US stocks, ~0.05% fee |
 | BTC (Bitcoin) | 7% | Largest, most established crypto |
 | ETH (Ethereum) | 3% | Second-largest crypto |
@@ -73,7 +75,7 @@ regular schedule, whatever the price.
 
 ## Dividends
 
-VTI and VXUS pay dividends every quarter (roughly March, June,
+SCHD, VTI and VXUS pay dividends every quarter (roughly March, June,
 September and December). BTC and ETH pay none. Dividends are always
 reinvested, never withdrawn or left idle.
 
@@ -87,9 +89,10 @@ reinvested, never withdrawn or left idle.
   skill).
 - Dividends are taxable each year in this account, even when
   reinvested. Robinhood reports them on the 1099-DIV.
-- Do not chase high-yield funds for the dividends alone. A dividend
-  fund (SCHD) is only added through a strategy review, if income
-  becomes a goal.
+- The user's goal (outside crypto) is dividend income, met through
+  SCHD plus the dividends of VTI and VXUS. Still judge holdings by
+  total return, not yield alone. Do not chase high-yield single stocks
+  or REITs (for example UHT) for the yield.
 
 ## Strategy reviews and adding holdings
 
@@ -121,7 +124,6 @@ low-cost; research each with the robinhood-research skill first):
 | BND (Vanguard Total Bond Market) | Steadier ballast; cushions stock drops | $5,000+, or sooner if drops feel too hard |
 | AVUV (small-cap value) | Tilt toward historically higher-returning stocks | $5,000+ |
 | VNQ (US real estate) | Real estate exposure | $10,000+ |
-| SCHD (dividend stocks) | Income tilt | If income becomes a goal |
 
 Single stocks, sector bets, leveraged funds and other coins stay off
 the list.

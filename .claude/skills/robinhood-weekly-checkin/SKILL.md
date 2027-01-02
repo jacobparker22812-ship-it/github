@@ -35,7 +35,8 @@ Keep it short. Use this layout:
 
 | Holding | Amount | Value | Cost | Gain/loss | Weight | Target |
 |---|---|---|---|---|---|---|
-| VTI | ... shares | ... | ... | ... | ...% | 65% |
+| SCHD | ... shares | ... | ... | ... | ...% | 45% |
+| VTI | ... shares | ... | ... | ... | ...% | 20% |
 | VXUS | ... shares | ... | ... | ... | ...% | 20% |
 | BTC | ... BTC | ... | ... | ... | ...% | 7% |
 | ETH | ... ETH | ... | ... | ... | ...% | 3% |

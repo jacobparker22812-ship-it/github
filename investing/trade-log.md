@@ -57,6 +57,12 @@ for the next cycle. Crypto ~5% of the account after these buys.
 cap) after the user's 2026-12-03 BTC buy, so ETH's $10.70 share stayed in
 cash. New money goes to VTI/VXUS until crypto is back under the cap.
 
+## Plan changes
+
+| Date | Change | Approved by user |
+|---|---|---|
+| 2027-01-02 | Dividend focus: SCHD 45%, VTI 20% (was 65%), VXUS 20%, BTC 7%, ETH 3%, cash 5%. Moving there with new money; no sells | Yes |
+
 ## Dividends
 
 | Date | Fund | Amount | Reinvested | Note |

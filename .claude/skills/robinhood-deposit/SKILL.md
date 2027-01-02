@@ -6,7 +6,7 @@ description: Invest new money that has arrived in the user's Robinhood Agentic a
 # Deposit handler
 
 Follow the robinhood-guardrails skill for every order. The targets come
-from the robinhood-investing skill: VTI 65%, VXUS 20%, BTC 7%, ETH 3%,
+from the robinhood-investing skill: SCHD 45%, VTI 20%, VXUS 20%, BTC 7%, ETH 3%,
 cash 5%.
 
 Every buy follows the dollar-cost averaging rules in the
@@ -61,6 +61,8 @@ two weeks) on arrival, whatever the price, with no extra buys in between.
    the robinhood-trade-log skill.
 
 ## Example
+
+(From the original 65/20/7/3/5 plan; the method is unchanged.)
 
 Holdings VTI $350, VXUS $125, no crypto, cash $225 (a $200 deposit plus
 the old $25):

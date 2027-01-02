@@ -14,7 +14,7 @@ limit, and only for that one order.
 
 - Only the account nicknamed "Agentic" (tradable by the agent in
   `get_accounts`). Never any other account.
-- Only these symbols may be bought: **VTI, VXUS, BTC, ETH**. Anything
+- Only these symbols may be bought: **SCHD, VTI, VXUS, BTC, ETH**. Anything
   else needs the user to name the symbol and approve it explicitly.
 - No options, margin, short selling, leveraged or inverse ETFs, or
   other crypto coins.
